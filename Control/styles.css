@@ -76,10 +76,10 @@ y {
 [hide] {display:none;}
 @scope([fx]) {td{border:0px;border-right:1px solid green;vertical-align:top;padding:0px 0px 0px 0px;white-space:nowrap;overflow-x:clip;}}
 [B3D] {
+			padding-bottom: 6px;
             background-Image:linear-gradient(to bottom,lightblue, blue, navy);
-            //background-Image:linear-gradient(to bottom,pink, red, maroon);
-            background-Size:100% 3px;
-            background-Position:top left;
+            background-Size:100% 4px;
+            background-Position:bottom left;
             background-Repeat:no-repeat;}
 v1 {display:inline-block;line-Height:1;position:absolute;top:1px;left:1px;font-size:50%;color:blue;background-color:yellow;text-align:center;border:1px solid black;padding: 1px;box-shadow:1px 1px 3px black}
 [w20] {width:2ex;}

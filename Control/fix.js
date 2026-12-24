@@ -19,37 +19,6 @@ function MySort(a, b)
 	if (valB < 0) valB = 999;
 	return valA - valB;
 }
-function showParts(parts)
-{
-	const tables = document.querySelectorAll("table[fx]");
-	let m = tables.length;
-	parts += '!H';
-	for (let t = 0; t < m; t++)
-	{
-		let rows = tables[t].querySelectorAll('tr[PL]');
-		let gotVis = false;
-		for (let i = 0; i < rows.length; i++)
-		{
-			let att = rows[i].getAttribute('PL');
-			if ('SATBMLE!'.indexOf(att) < 0) att = 'z';
-			const ind = parts.indexOf(att);
-			if (ind >= 0)
-			{
-				let vis = parts[ind + 1];
-				if (vis === 'V')
-				{
-					rows[i].style.display = 'table-row';
-					gotVis = true;
-				}
-				else rows[i].style.display = 'none';
-			}
-		}
-		if (!gotVis)
-		{
-			rows[rows.length-1].style.display = 'table-row';
-		}
-	}
-}
 function createColumnsRow()
 {
 	const tables = document.querySelectorAll("table[fx]");
@@ -181,7 +150,9 @@ async function FixRows(data)
 			{
 				const bn = rows[i].getAttribute('bn');
 				if (bn == '1' || bn === null)
-				rows[i].setAttribute('B3D', '');
+				{
+					rows[i].setAttribute('B3D', '');
+				}
 			}
 		}
 		const up = '\u2191';

@@ -383,6 +383,14 @@ async loadTracks()
 		}
 	});
 }
+set keepPlaying( value)
+{
+	this.#keepPlaying = value;
+}
+get keepPlaying()
+{
+	return this.#keepPlaying;
+}
 play()
 {
 	if (this.#isPlaying) return;
